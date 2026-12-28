@@ -35,42 +35,51 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body class="dark">
-<header><span class="logo">NP<span>.</span></span><span class="city">Bengaluru, India</span>
-<nav><a href="#story">My story</a><a href="https://www.linkedin.com/in/podishettynaresh/">LinkedIn ↗</a>
+<header><a href="#home" class="logo" aria-label="Naresh Podishetty home">NP</a>
+<nav><a href="#story">My story</a><a href="#recognition">Recognition</a><a href="#connect">Connect</a>
 <button hidden aria-label="Dark theme" aria-pressed="false">☾</button></nav></header>
 <main>
-<div class="hero">
+<div class="hero" id="home">
 <div class="intro">
-<small>Product leadership &amp; enterprise AI</small>
+<small>Bengaluru, India</small>
 <h1>Naresh<br>Podishetty</h1>
-<p>I’m an engineer and product leader based in Bengaluru. At West Pharmaceutical Services, I lead global teams building digital products and bringing AI into everyday work.</p>
-<a class="cta" href="https://www.linkedin.com/in/podishettynaresh/">Connect on LinkedIn <span>↗</span></a>
+<p class="role">Director, Product Development &amp; Incubation<br><span>West Pharmaceutical Services</span></p>
+<p>I build software and lead the teams behind it. These days, I’m focused on how people in healthcare can use AI in their day-to-day work.</p>
+<a class="cta" href="#story">My story <span>↓</span></a>
 </div>
-<figure><img src="naresh-podishetty.jpg" width="960" height="960" alt="Naresh Podishetty" fetchpriority="high">
-<svg viewBox="0 0 500 120" fill="none" stroke="currentColor" aria-hidden="true">
-<path d="M0 28 C150 142 305 -58 500 66"/>
-<path d="M0 33 C150 139 305 -49 500 69"/>
-<path d="M0 38 C150 136 305 -40 500 72"/>
-<path d="M0 43 C150 133 305 -31 500 75"/>
-<path d="M0 48 C150 130 305 -22 500 78"/>
-<path d="M0 53 C150 127 305 -13 500 81"/>
-<path d="M0 58 C150 124 305 -4 500 84"/>
-<path d="M0 63 C150 121 305 5 500 87"/>
-<path d="M0 68 C150 118 305 14 500 90"/>
-<path d="M0 73 C150 115 305 23 500 93"/>
-<path d="M0 78 C150 112 305 32 500 96"/>
-<path d="M0 83 C150 109 305 41 500 99"/>
-<path d="M0 88 C150 106 305 50 500 102"/>
-<path d="M0 93 C150 103 305 59 500 105"/>
-</svg></figure>
+<figure><img src="portrait.jpg" width="1200" height="1800" alt="Naresh Podishetty" fetchpriority="high"></figure>
 </div>
 <section id="story"><h2>My story</h2><div>
-<p>I started out building an online grocery store. At Microsoft, I worked on connected cars and Singapore’s digital identity services. Across those very different projects, I learned to ask the same question. What gets easier for the person using this?</p>
-<p>Today, as Director of Product Development &amp; Incubation at West, I bring that question to enterprise AI. I led the rollout of WestGPT so employees could use generative AI securely at work.</p>
-<p>Building a team in Bengaluru and mentoring engineers across continents have been just as important to me. In 2023, West recognized my technical leadership and mentoring with its Distinguished Scientist, Technologist &amp; Engineer honor.</p>
+<p>I started out building an online grocery store, from checkout to deployment. At Microsoft, I worked on connected cars and Singapore’s digital identity services. What stayed with me was how much engineering goes into making a task feel simple.</p>
+<p>At West, I led the rollout of WestGPT, giving employees a secure way to use generative AI. I’m interested in what happens after launch, when people decide whether a new tool deserves a place in their daily routine.</p>
+<p>I helped build West’s engineering team in Bengaluru, too. Mentoring engineers across continents has become one of the most rewarding parts of my work.</p>
+</div></section>
+<section id="recognition">
+<h2>Recognition</h2>
+<div>
+<small>West Pharmaceutical Services · Nov&nbsp;2023</small>
+<h3>Distinguished Scientist, Technologist &amp; Engineer <em>(DSTE)</em></h3>
+<p>West recognized my technical leadership and my work helping engineers grow through mentoring.</p>
+<div class="distinction">William S. West Excellence Award <span>2021 &amp; 2023</span></div>
+</div>
+</section>
+<section id="credentials">
+<h2>Selected credentials</h2>
+<div>
+<small>Microsoft certifications</small>
+<ul>
+<li>AI Transformation Leader <time datetime="2026-12">Dec 2026</time></li>
+<li>Azure IoT Developer Specialty <time datetime="2021-04">Apr 2021</time></li>
+<li>Azure Solutions Architect Expert <time datetime="2021-03">Mar 2021</time></li>
+</ul>
+</div>
+</section>
+<section id="connect"><h2>Let’s connect</h2><div>
+<p>Working on enterprise AI or growing an engineering team? I’d love to hear what you’re learning.</p>
+<a class="contact" href="https://www.linkedin.com/in/podishettynaresh/">Connect on LinkedIn ↗</a>
 </div></section>
 </main>
-<footer>Naresh Podishetty <a href="https://www.linkedin.com/in/podishettynaresh/">Full career &amp; credentials on LinkedIn ↗</a></footer>
+<footer>Naresh Podishetty <a href="#home">Back to top ↑</a></footer>
 <script>
 const toggle = document.querySelector('button')
 function theme(dark) {
